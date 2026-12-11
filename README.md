@@ -21,11 +21,14 @@ per-puzzle values.
 
 The full leaderboard, newest-100 leaderboard, and cost chart highlight **GPT-6.3 Astra (high)**.
 
-| Model | Score on 940 puzzles | Fully solved | Estimated cost per response at standard prices |
-|---|---:|---:|---:|
-| GPT-6.3 Astra (high) | 98.58 | 916 | 1.00¢ |
+| Model | Score on 940 puzzles | Fully solved | Newest 100 score | Estimated cost per response at standard prices |
+|---|---:|---:|---:|---:|
+| GPT-6.3 Astra (high) | 98.58% | 916 | 97.50% | 1.00¢ |
+| GPT-6.2 Astra (high) | 98.23% | 909 | 98.25% | 1.46¢ |
 
-GPT-6.2 Astra (high) scored 98.23 on the same 940 puzzles and fully solved 909.
+Astra 6.3 solved seven more puzzles than 6.2 at an estimated 32% lower cost
+per response. Its score rose by 0.35 percentage points overall and fell by
+0.75 points on the newest 100 puzzles.
 
 Scoreboard and model-comparison charts apply the current chart-suppression
 policy. The leaderboard tables retain every full-coverage result, including
