@@ -17,18 +17,19 @@ per-puzzle values.
 
 ### Chart: Extended Version
 
-![940-puzzle leaderboard with GPT-6.3 Astra (high) highlighted](images/nyt_connections_chart_highlighted.png)
+![940-puzzle leaderboard with DeepSeek V4.1 Flash 1214 (high) highlighted](images/nyt_connections_chart_highlighted.png)
 
-The full leaderboard, newest-100 leaderboard, and cost chart highlight **GPT-6.3 Astra (high)**.
+The charts highlight **DeepSeek V4.1 Flash 1214 (high)**. Arrows on the cost and
+introduction-date charts connect the October and December Flash releases.
 
 | Model | Score on 940 puzzles | Fully solved | Newest 100 score | Estimated cost per response at standard prices |
 |---|---:|---:|---:|---:|
-| GPT-6.3 Astra (high) | 98.58% | 916 | 97.50% | 1.00¢ |
-| GPT-6.2 Astra (high) | 98.23% | 909 | 98.25% | 1.46¢ |
+| DeepSeek V4.1 Flash 1214 (high) | 92.28% | 807 | 90.94% | 0.335¢ |
+| DeepSeek V4.1 Flash 1017 (high) | 92.80% | 816 | 91.31% | 0.530¢ |
 
-Astra 6.3 solved seven more puzzles than 6.2 at an estimated 32% lower cost
-per response. Its score rose by 0.35 percentage points overall and fell by
-0.75 points on the newest 100 puzzles.
+Flash 1214 fully solved nine fewer puzzles than Flash 1017 at an estimated
+37% lower cost per response. Its score fell by 0.52 percentage points
+overall and 0.38 points on the newest 100 puzzles.
 
 Scoreboard and model-comparison charts apply the current chart-suppression
 policy. The leaderboard tables retain every full-coverage result, including
@@ -69,129 +70,130 @@ The main board includes only models that completed all 940 puzzles.
 |25|Claude Fable 5 (high reasoning)|92.7|940|
 |26|Gemini 3.5 Flash|92.6|940|
 |27|GPT-5.5 (medium reasoning)|92.4|940|
-|28|Claude Opus 5 (high reasoning)|92.2|940|
-|29|Claude Opus 4.6 (high reasoning)|92.1|940|
-|30|DeepSeek V4 Pro (high reasoning)|91.3|940|
-|31|GPT-5.4 (xhigh reasoning)|91.3|940|
-|32|Claude Opus 4.8 (xhigh reasoning)|91.1|940|
-|33|GPT-5.6 Sol (high reasoning)|91.0|940|
-|34|Qwen 4 Max (high)|90.8|940|
-|35|GPT-5.4 (high reasoning)|90.6|940|
-|36|GPT-6 Sol (high reasoning)|90.1|940|
-|37|Claude Fable 5.1 (high reasoning)|90.0|940|
-|38|Grok 4.20 Multi-Agent Exp Beta 0304|89.6|940|
-|39|DeepSeek V4 Flash|89.6|940|
-|40|DeepSeek V4.1 Flash (high reasoning)|89.6|940|
-|41|Gemini 3.6 Flash|89.0|940|
-|42|Claude Opus 5.5 (high reasoning)|88.5|940|
-|43|Claude Opus 4.8 (high reasoning)|88.3|940|
-|44|Qwen 3.8 Max|88.3|940|
-|45|Claude Opus 5.5 (medium reasoning)|87.8|940|
-|46|GPT-5.4 (medium reasoning)|87.8|940|
-|47|Grok 4.1 Fast Reasoning|87.4|940|
-|48|Kimi K2.6|87.2|940|
-|49|GPT-6.1 Terra (high reasoning)|86.8|940|
-|50|Grok 4.20 0309 (Reasoning)|85.4|940|
-|51|Qwen 3.7 Max|85.1|940|
-|52|Muse Spark 1.3 (high reasoning)|85.1|940|
-|53|Muse Spark 1.1 (high reasoning)|84.9|940|
-|54|Grok 4.20 Reasoning Exp Beta 0304|83.7|940|
-|55|GPT-5.2 (xhigh reasoning)|83.6|940|
-|56|Tencent Hy4 (high)|83.5|940|
-|57|Gemini 3 Flash Preview|83.1|940|
-|58|Claude Sonnet 4.6 (high reasoning)|80.9|940|
-|59|Claude Sonnet 5.5 (high reasoning)|80.5|940|
-|60|Grok 4.6 (xhigh reasoning)|80.0|940|
-|61|Grok 4.5 (high reasoning)|79.9|940|
-|62|GPT-5.2 Pro|79.3|940|
-|63|Muse Spark 1.2 (high reasoning)|79.2|940|
-|64|Grok 4.6 (high reasoning)|79.0|940|
-|65|GPT-5.6 Terra (high reasoning)|78.4|940|
-|66|Muse Spark Open (high reasoning)|78.4|940|
-|67|GLM-5.1|77.7|940|
-|68|ByteDance Seed2.1 Pro|77.5|940|
-|69|Grok 4.7 (high reasoning)|76.8|940|
-|70|Step 5 Preview (high reasoning)|76.6|940|
-|71|Claude Sonnet 4.6 Thinking 32K|76.4|940|
-|72|Claude Opus 4.6 Thinking 16K|76.4|940|
-|73|GLM-5.4 (high reasoning)|76.3|940|
-|74|Amazon Ergo 1.0 (high)|75.2|940|
-|75|Claude Sonnet 5 (high reasoning)|75.1|940|
-|76|GLM-5|74.8|940|
-|77|Qwen 3.7 Plus|74.8|940|
-|78|GLM-5.2 (high reasoning)|74.3|940|
-|79|GLM-5.3 (high reasoning)|74.2|940|
-|80|Qwen 3.6 Max Preview|74.1|940|
-|81|Gemma 4 31B Reasoning|70.6|940|
-|82|Kimi K2.5 Thinking|69.9|940|
-|83|GPT-5.6 Luna (high reasoning)|69.4|940|
-|84|GPT-6 Luna (high reasoning)|68.7|940|
-|85|Tencent Hy4 Preview|68.2|940|
-|86|GPT-5.2 (high reasoning)|68.1|940|
-|87|DeepSeek V4 Pro Preview|67.3|940|
-|88|Claude Haiku 5.5 (high reasoning)|65.7|940|
-|89|MiniMax-M3|65.1|940|
-|90|GPT-5.4 Mini (xhigh reasoning)|61.8|940|
-|91|GPT-5.2 (medium reasoning)|60.6|940|
-|92|Gemini 3.5 Flash-Lite (high reasoning)|60.4|940|
-|93|Qwen 3.6 Plus|60.3|940|
-|94|Qwen3.5-397B-A17B|58.9|940|
-|95|MiniMax M4 (high reasoning)|56.7|940|
-|96|Grok 4.3|55.2|940|
-|97|Qwen3.8-27B|54.5|940|
-|98|GPT-5.2 (low reasoning)|54.2|940|
-|99|Claude Opus 4.5 Thinking 16K|52.5|940|
-|100|Qwen3.5-122B-A10B|51.7|940|
-|101|Qwen4-35B-A3B (high)|50.3|940|
-|102|Claude Opus 4.5 (no reasoning)|49.4|940|
-|103|Claude Sonnet 4.6 Thinking 16K|48.0|940|
-|104|Qwen3.5-27B|47.9|940|
-|105|Claude Sonnet 4.6 (no reasoning)|44.8|940|
-|106|Qwen 3.7 Flash|43.8|940|
-|107|Claude Opus 4.6 (no reasoning)|43.2|940|
-|108|Step 5 (high reasoning)|42.0|940|
-|109|Qwen3.6-35B-A3B|41.6|940|
-|110|Tencent Hy3 (high)|41.2|940|
-|111|Step 3.7 Flash (high reasoning)|39.7|940|
-|112|Claude Opus 4.7 (high reasoning)|39.0|940|
-|113|Claude Sonnet 4.5 Thinking 16K|37.3|940|
-|114|DeepSeek V3.2|36.7|940|
-|115|Claude Sonnet 4.5 (no reasoning)|35.8|940|
-|116|Xiaomi MiMo V2.5 Pro|34.4|940|
-|117|Qwen3 Max (2026-01-23)|30.1|940|
-|118|Step 3.5 Flash|28.4|940|
-|119|ByteDance Seed2.0 Pro|28.4|940|
-|120|MiniMax M3.1 Flash (high reasoning)|28.3|940|
-|121|Mistral Large 4 (high)|27.4|940|
-|122|Xiaomi MiMo V2 Pro|25.8|940|
-|123|MiniMax-M2.7|24.7|940|
-|124|Baidu Ernie 5.1|23.4|940|
-|125|GPT-5.5 (no reasoning)|22.0|940|
-|126|GPT-5.4 (no reasoning)|17.8|940|
-|127|LongCat Flash Thinking|17.7|940|
-|128|Tencent Hy3 Preview|17.2|940|
-|129|MiniMax-M2.5|16.8|940|
-|130|Arcee Trinity Large Thinking|16.5|940|
-|131|Gemma 4 31B IT|15.7|940|
-|132|Nemotron 3 Super|15.4|940|
-|133|MiniMax-M2|14.8|940|
-|134|GPT-5.2 (no reasoning)|14.5|940|
-|135|Claude 4.5 Haiku|14.3|940|
-|136|Mistral Medium 3.5 (high)|12.9|940|
-|137|Grok 4.1 Fast Non-Reasoning|12.3|940|
-|138|Qwen 3 Max Thinking|11.8|940|
-|139|MiniMax-M2.1|11.2|940|
-|140|Claude Opus 4.7 (no reasoning)|10.8|940|
-|141|Baidu Ernie 5.0|10.3|940|
-|142|Grok 4.20 0309 (Non-Reasoning)|8.6|940|
-|143|DeepSeek V3.2 (no reasoning)|8.2|940|
-|144|Gemini 3.1 Flash-Lite Preview|8.2|940|
-|145|Llama 4 Maverick|8.0|940|
-|146|Grok 4.20 Non-Reasoning Exp Beta 0304|7.6|940|
-|147|Mistral Large 3|7.5|940|
-|148|Tencent Hy3 (non-thinking)|6.9|940|
-|149|Mistral Medium 3.1|6.5|940|
-|150|Ling 2.6 1T|4.1|940|
+|28|DeepSeek V4.1 Flash 1214 (high reasoning)|92.3|940|
+|29|Claude Opus 5 (high reasoning)|92.2|940|
+|30|Claude Opus 4.6 (high reasoning)|92.1|940|
+|31|DeepSeek V4 Pro (high reasoning)|91.3|940|
+|32|GPT-5.4 (xhigh reasoning)|91.3|940|
+|33|Claude Opus 4.8 (xhigh reasoning)|91.1|940|
+|34|GPT-5.6 Sol (high reasoning)|91.0|940|
+|35|Qwen 4 Max (high)|90.8|940|
+|36|GPT-5.4 (high reasoning)|90.6|940|
+|37|GPT-6 Sol (high reasoning)|90.1|940|
+|38|Claude Fable 5.1 (high reasoning)|90.0|940|
+|39|Grok 4.20 Multi-Agent Exp Beta 0304|89.6|940|
+|40|DeepSeek V4 Flash|89.6|940|
+|41|DeepSeek V4.1 Flash (high reasoning)|89.6|940|
+|42|Gemini 3.6 Flash|89.0|940|
+|43|Claude Opus 5.5 (high reasoning)|88.5|940|
+|44|Claude Opus 4.8 (high reasoning)|88.3|940|
+|45|Qwen 3.8 Max|88.3|940|
+|46|Claude Opus 5.5 (medium reasoning)|87.8|940|
+|47|GPT-5.4 (medium reasoning)|87.8|940|
+|48|Grok 4.1 Fast Reasoning|87.4|940|
+|49|Kimi K2.6|87.2|940|
+|50|GPT-6.1 Terra (high reasoning)|86.8|940|
+|51|Grok 4.20 0309 (Reasoning)|85.4|940|
+|52|Qwen 3.7 Max|85.1|940|
+|53|Muse Spark 1.3 (high reasoning)|85.1|940|
+|54|Muse Spark 1.1 (high reasoning)|84.9|940|
+|55|Grok 4.20 Reasoning Exp Beta 0304|83.7|940|
+|56|GPT-5.2 (xhigh reasoning)|83.6|940|
+|57|Tencent Hy4 (high)|83.5|940|
+|58|Gemini 3 Flash Preview|83.1|940|
+|59|Claude Sonnet 4.6 (high reasoning)|80.9|940|
+|60|Claude Sonnet 5.5 (high reasoning)|80.5|940|
+|61|Grok 4.6 (xhigh reasoning)|80.0|940|
+|62|Grok 4.5 (high reasoning)|79.9|940|
+|63|GPT-5.2 Pro|79.3|940|
+|64|Muse Spark 1.2 (high reasoning)|79.2|940|
+|65|Grok 4.6 (high reasoning)|79.0|940|
+|66|GPT-5.6 Terra (high reasoning)|78.4|940|
+|67|Muse Spark Open (high reasoning)|78.4|940|
+|68|GLM-5.1|77.7|940|
+|69|ByteDance Seed2.1 Pro|77.5|940|
+|70|Grok 4.7 (high reasoning)|76.8|940|
+|71|Step 5 Preview (high reasoning)|76.6|940|
+|72|Claude Sonnet 4.6 Thinking 32K|76.4|940|
+|73|Claude Opus 4.6 Thinking 16K|76.4|940|
+|74|GLM-5.4 (high reasoning)|76.3|940|
+|75|Amazon Ergo 1.0 (high)|75.2|940|
+|76|Claude Sonnet 5 (high reasoning)|75.1|940|
+|77|GLM-5|74.8|940|
+|78|Qwen 3.7 Plus|74.8|940|
+|79|GLM-5.2 (high reasoning)|74.3|940|
+|80|GLM-5.3 (high reasoning)|74.2|940|
+|81|Qwen 3.6 Max Preview|74.1|940|
+|82|Gemma 4 31B Reasoning|70.6|940|
+|83|Kimi K2.5 Thinking|69.9|940|
+|84|GPT-5.6 Luna (high reasoning)|69.4|940|
+|85|GPT-6 Luna (high reasoning)|68.7|940|
+|86|Tencent Hy4 Preview|68.2|940|
+|87|GPT-5.2 (high reasoning)|68.1|940|
+|88|DeepSeek V4 Pro Preview|67.3|940|
+|89|Claude Haiku 5.5 (high reasoning)|65.7|940|
+|90|MiniMax-M3|65.1|940|
+|91|GPT-5.4 Mini (xhigh reasoning)|61.8|940|
+|92|GPT-5.2 (medium reasoning)|60.6|940|
+|93|Gemini 3.5 Flash-Lite (high reasoning)|60.4|940|
+|94|Qwen 3.6 Plus|60.3|940|
+|95|Qwen3.5-397B-A17B|58.9|940|
+|96|MiniMax M4 (high reasoning)|56.7|940|
+|97|Grok 4.3|55.2|940|
+|98|Qwen3.8-27B|54.5|940|
+|99|GPT-5.2 (low reasoning)|54.2|940|
+|100|Claude Opus 4.5 Thinking 16K|52.5|940|
+|101|Qwen3.5-122B-A10B|51.7|940|
+|102|Qwen4-35B-A3B (high)|50.3|940|
+|103|Claude Opus 4.5 (no reasoning)|49.4|940|
+|104|Claude Sonnet 4.6 Thinking 16K|48.0|940|
+|105|Qwen3.5-27B|47.9|940|
+|106|Claude Sonnet 4.6 (no reasoning)|44.8|940|
+|107|Qwen 3.7 Flash|43.8|940|
+|108|Claude Opus 4.6 (no reasoning)|43.2|940|
+|109|Step 5 (high reasoning)|42.0|940|
+|110|Qwen3.6-35B-A3B|41.6|940|
+|111|Tencent Hy3 (high)|41.2|940|
+|112|Step 3.7 Flash (high reasoning)|39.7|940|
+|113|Claude Opus 4.7 (high reasoning)|39.0|940|
+|114|Claude Sonnet 4.5 Thinking 16K|37.3|940|
+|115|DeepSeek V3.2|36.7|940|
+|116|Claude Sonnet 4.5 (no reasoning)|35.8|940|
+|117|Xiaomi MiMo V2.5 Pro|34.4|940|
+|118|Qwen3 Max (2026-01-23)|30.1|940|
+|119|Step 3.5 Flash|28.4|940|
+|120|ByteDance Seed2.0 Pro|28.4|940|
+|121|MiniMax M3.1 Flash (high reasoning)|28.3|940|
+|122|Mistral Large 4 (high)|27.4|940|
+|123|Xiaomi MiMo V2 Pro|25.8|940|
+|124|MiniMax-M2.7|24.7|940|
+|125|Baidu Ernie 5.1|23.4|940|
+|126|GPT-5.5 (no reasoning)|22.0|940|
+|127|GPT-5.4 (no reasoning)|17.8|940|
+|128|LongCat Flash Thinking|17.7|940|
+|129|Tencent Hy3 Preview|17.2|940|
+|130|MiniMax-M2.5|16.8|940|
+|131|Arcee Trinity Large Thinking|16.5|940|
+|132|Gemma 4 31B IT|15.7|940|
+|133|Nemotron 3 Super|15.4|940|
+|134|MiniMax-M2|14.8|940|
+|135|GPT-5.2 (no reasoning)|14.5|940|
+|136|Claude 4.5 Haiku|14.3|940|
+|137|Mistral Medium 3.5 (high)|12.9|940|
+|138|Grok 4.1 Fast Non-Reasoning|12.3|940|
+|139|Qwen 3 Max Thinking|11.8|940|
+|140|MiniMax-M2.1|11.2|940|
+|141|Claude Opus 4.7 (no reasoning)|10.8|940|
+|142|Baidu Ernie 5.0|10.3|940|
+|143|Grok 4.20 0309 (Non-Reasoning)|8.6|940|
+|144|DeepSeek V3.2 (no reasoning)|8.2|940|
+|145|Gemini 3.1 Flash-Lite Preview|8.2|940|
+|146|Llama 4 Maverick|8.0|940|
+|147|Grok 4.20 Non-Reasoning Exp Beta 0304|7.6|940|
+|148|Mistral Large 3|7.5|940|
+|149|Tencent Hy3 (non-thinking)|6.9|940|
+|150|Mistral Medium 3.1|6.5|940|
+|151|Ling 2.6 1T|4.1|940|
 
 ---
 ## Model comparison scatter charts
@@ -320,7 +322,7 @@ token usage and standard list prices for every model, regardless of the
 execution tier. They are estimates rather than billed totals.
 Time-varying prices are averaged over their full pricing cycle.
 
-![Score versus estimated cost per answer with GPT-6.3 Astra (high) highlighted](images/model_cost_vs_performance_highlighted.png)
+![Score versus estimated cost per answer with DeepSeek V4.1 Flash 1214 (high) highlighted](images/model_cost_vs_performance_highlighted.png)
 
 ---
 ### Correlation of puzzle-level results: heatmap
@@ -335,7 +337,7 @@ To counteract the possibility of an LLM's training data including the solutions,
 ---
 ### Chart: Newest 100 puzzles, extended version
 
-![Newest-100 leaderboard with GPT-6.3 Astra (high) highlighted](images/nyt_connections_chart_latest100_highlighted.png)
+![Newest-100 leaderboard with DeepSeek V4.1 Flash 1214 (high) highlighted](images/nyt_connections_chart_latest100_highlighted.png)
 
 This scoreboard chart applies the same chart-suppression policy as the full
 benchmark chart.
@@ -374,128 +376,129 @@ This view applies the same scoring rule to the newest 100 puzzles for every full
 |26|Kimi K3|92.1|100|
 |27|Claude Opus 5 (high reasoning)|91.9|100|
 |28|DeepSeek V4.1 Flash 1017 (high reasoning)|91.3|100|
-|29|Gemini 3.5 Flash|90.8|100|
-|30|Claude Opus 4.8 (xhigh reasoning)|90.6|100|
-|31|Claude Opus 5.5 (high reasoning)|90.6|100|
-|32|Kimi K3.1 Pro (high reasoning)|90.2|100|
-|33|GPT-6.1 Terra (high reasoning)|90.2|100|
-|34|Qwen 3.8 Max|88.9|100|
-|35|GPT-6 Sol (high reasoning)|88.8|100|
-|36|Claude Fable 5.1 (high reasoning)|88.5|100|
-|37|Gemini 3.6 Flash|88.5|100|
-|38|DeepSeek V4 Pro (high reasoning)|88.4|100|
-|39|GPT-5.4 (high reasoning)|88.4|100|
-|40|Claude Opus 4.6 (high reasoning)|88.1|100|
-|41|GPT-5.5 (medium reasoning)|87.3|100|
-|42|DeepSeek V4 Flash|87.2|100|
-|43|Qwen 4 Max (high)|86.6|100|
-|44|DeepSeek V4.1 Flash (high reasoning)|86.1|100|
-|45|Tencent Hy4 (high)|86.0|100|
-|46|Grok 4.20 Multi-Agent Exp Beta 0304|85.2|100|
-|47|Muse Spark 1.1 (high reasoning)|84.8|100|
-|48|GPT-5.4 (medium reasoning)|84.4|100|
-|49|Muse Spark 1.3 (high reasoning)|83.6|100|
-|50|Claude Opus 5.5 (medium reasoning)|83.4|100|
-|51|Kimi K2.6|80.2|100|
-|52|Claude Sonnet 5.5 (high reasoning)|79.1|100|
-|53|Qwen 3.7 Max|78.9|100|
-|54|GPT-5.2 (xhigh reasoning)|78.6|100|
-|55|Claude Opus 4.6 Thinking 16K|78.4|100|
-|56|GLM-5.1|77.6|100|
-|57|Grok 4.20 0309 (Reasoning)|77.4|100|
-|58|ByteDance Seed2.1 Pro|77.4|100|
-|59|Muse Spark 1.2 (high reasoning)|77.2|100|
-|60|Grok 4.5 (high reasoning)|77.2|100|
-|61|Grok 4.20 Reasoning Exp Beta 0304|77.1|100|
-|62|Grok 4.6 (xhigh reasoning)|77.1|100|
-|63|Step 5 Preview (high reasoning)|75.4|100|
-|64|Amazon Ergo 1.0 (high)|75.4|100|
-|65|Grok 4.1 Fast Reasoning|75.2|100|
-|66|Grok 4.6 (high reasoning)|74.6|100|
-|67|Muse Spark Open (high reasoning)|74.3|100|
-|68|Claude Sonnet 4.6 (high reasoning)|74.1|100|
-|69|GLM-5.4 (high reasoning)|73.1|100|
-|70|GLM-5.2 (high reasoning)|72.8|100|
-|71|Grok 4.7 (high reasoning)|72.8|100|
-|72|GPT-5.6 Terra (high reasoning)|72.4|100|
-|73|GLM-5.3 (high reasoning)|72.2|100|
-|74|GPT-5.2 Pro|71.8|100|
-|75|Qwen 3.7 Plus|70.9|100|
-|76|Claude Sonnet 5 (high reasoning)|69.9|100|
-|77|Claude Sonnet 4.6 Thinking 32K|69.4|100|
-|78|Qwen 3.6 Max Preview|69.4|100|
-|79|GLM-5|67.5|100|
-|80|GPT-5.2 (high reasoning)|66.2|100|
-|81|GPT-5.6 Luna (high reasoning)|66.1|100|
-|82|Gemma 4 31B Reasoning|65.9|100|
-|83|GPT-6 Luna (high reasoning)|65.8|100|
-|84|Claude Haiku 5.5 (high reasoning)|64.9|100|
-|85|Tencent Hy4 Preview|64.2|100|
-|86|Kimi K2.5 Thinking|63.7|100|
-|87|MiniMax-M3|63.4|100|
-|88|GPT-5.4 Mini (xhigh reasoning)|62.5|100|
-|89|Gemini 3 Flash Preview|61.8|100|
-|90|Gemini 3.5 Flash-Lite (high reasoning)|60.7|100|
-|91|DeepSeek V4 Pro Preview|59.9|100|
-|92|MiniMax M4 (high reasoning)|57.9|100|
-|93|Qwen 3.6 Plus|57.1|100|
-|94|GPT-5.2 (medium reasoning)|55.8|100|
-|95|Qwen3.8-27B|52.0|100|
-|96|Claude Opus 4.5 Thinking 16K|51.6|100|
-|97|Qwen3.5-397B-A17B|47.1|100|
-|98|GPT-5.2 (low reasoning)|46.4|100|
-|99|Grok 4.3|45.6|100|
-|100|Qwen3.5-122B-A10B|45.4|100|
-|101|Claude Sonnet 4.6 Thinking 16K|45.3|100|
-|102|Qwen3.5-27B|44.6|100|
-|103|Claude Sonnet 4.5 (no reasoning)|43.6|100|
-|104|Claude Sonnet 4.5 Thinking 16K|43.0|100|
-|105|Qwen4-35B-A3B (high)|43.0|100|
-|106|Claude Opus 4.5 (no reasoning)|42.0|100|
-|107|Tencent Hy3 (high)|40.6|100|
-|108|Claude Sonnet 4.6 (no reasoning)|40.4|100|
-|109|Claude Opus 4.7 (high reasoning)|39.3|100|
-|110|Claude 4.5 Haiku|37.5|100|
-|111|Claude Opus 4.6 (no reasoning)|37.2|100|
-|112|Step 5 (high reasoning)|37.0|100|
-|113|Qwen3.6-35B-A3B|35.5|100|
-|114|Qwen 3.7 Flash|35.4|100|
-|115|Step 3.7 Flash (high reasoning)|34.2|100|
-|116|Qwen3 Max (2026-01-23)|31.6|100|
-|117|Xiaomi MiMo V2.5 Pro|31.4|100|
-|118|DeepSeek V3.2|29.7|100|
-|119|MiniMax M3.1 Flash (high reasoning)|29.2|100|
-|120|MiniMax-M2.7|28.6|100|
-|121|ByteDance Seed2.0 Pro|28.0|100|
-|122|Mistral Large 4 (high)|27.2|100|
-|123|Step 3.5 Flash|22.8|100|
-|124|Xiaomi MiMo V2 Pro|22.0|100|
-|125|Baidu Ernie 5.1|20.0|100|
-|126|GPT-5.4 (no reasoning)|19.8|100|
-|127|GPT-5.5 (no reasoning)|19.1|100|
-|128|Tencent Hy3 Preview|18.9|100|
-|129|LongCat Flash Thinking|17.3|100|
-|130|Arcee Trinity Large Thinking|16.9|100|
-|131|MiniMax-M2.5|16.2|100|
-|132|GPT-5.2 (no reasoning)|15.8|100|
-|133|Gemma 4 31B IT|15.7|100|
-|134|Mistral Medium 3.5 (high)|14.6|100|
-|135|MiniMax-M2.1|12.8|100|
-|136|Nemotron 3 Super|12.4|100|
-|137|Claude Opus 4.7 (no reasoning)|11.9|100|
-|138|MiniMax-M2|11.9|100|
-|139|Qwen 3 Max Thinking|11.6|100|
-|140|Baidu Ernie 5.0|10.7|100|
-|141|Grok 4.20 0309 (Non-Reasoning)|9.4|100|
-|142|Mistral Large 3|8.9|100|
-|143|Gemini 3.1 Flash-Lite Preview|8.9|100|
-|144|Grok 4.1 Fast Non-Reasoning|8.8|100|
-|145|Tencent Hy3 (non-thinking)|8.2|100|
-|146|Llama 4 Maverick|8.1|100|
-|147|Grok 4.20 Non-Reasoning Exp Beta 0304|7.7|100|
-|148|Mistral Medium 3.1|7.1|100|
-|149|DeepSeek V3.2 (no reasoning)|6.8|100|
-|150|Ling 2.6 1T|5.5|100|
+|29|DeepSeek V4.1 Flash 1214 (high reasoning)|90.9|100|
+|30|Gemini 3.5 Flash|90.8|100|
+|31|Claude Opus 4.8 (xhigh reasoning)|90.6|100|
+|32|Claude Opus 5.5 (high reasoning)|90.6|100|
+|33|Kimi K3.1 Pro (high reasoning)|90.2|100|
+|34|GPT-6.1 Terra (high reasoning)|90.2|100|
+|35|Qwen 3.8 Max|88.9|100|
+|36|GPT-6 Sol (high reasoning)|88.8|100|
+|37|Claude Fable 5.1 (high reasoning)|88.5|100|
+|38|Gemini 3.6 Flash|88.5|100|
+|39|DeepSeek V4 Pro (high reasoning)|88.4|100|
+|40|GPT-5.4 (high reasoning)|88.4|100|
+|41|Claude Opus 4.6 (high reasoning)|88.1|100|
+|42|GPT-5.5 (medium reasoning)|87.3|100|
+|43|DeepSeek V4 Flash|87.2|100|
+|44|Qwen 4 Max (high)|86.6|100|
+|45|DeepSeek V4.1 Flash (high reasoning)|86.1|100|
+|46|Tencent Hy4 (high)|86.0|100|
+|47|Grok 4.20 Multi-Agent Exp Beta 0304|85.2|100|
+|48|Muse Spark 1.1 (high reasoning)|84.8|100|
+|49|GPT-5.4 (medium reasoning)|84.4|100|
+|50|Muse Spark 1.3 (high reasoning)|83.6|100|
+|51|Claude Opus 5.5 (medium reasoning)|83.4|100|
+|52|Kimi K2.6|80.2|100|
+|53|Claude Sonnet 5.5 (high reasoning)|79.1|100|
+|54|Qwen 3.7 Max|78.9|100|
+|55|GPT-5.2 (xhigh reasoning)|78.6|100|
+|56|Claude Opus 4.6 Thinking 16K|78.4|100|
+|57|GLM-5.1|77.6|100|
+|58|Grok 4.20 0309 (Reasoning)|77.4|100|
+|59|ByteDance Seed2.1 Pro|77.4|100|
+|60|Muse Spark 1.2 (high reasoning)|77.2|100|
+|61|Grok 4.5 (high reasoning)|77.2|100|
+|62|Grok 4.20 Reasoning Exp Beta 0304|77.1|100|
+|63|Grok 4.6 (xhigh reasoning)|77.1|100|
+|64|Step 5 Preview (high reasoning)|75.4|100|
+|65|Amazon Ergo 1.0 (high)|75.4|100|
+|66|Grok 4.1 Fast Reasoning|75.2|100|
+|67|Grok 4.6 (high reasoning)|74.6|100|
+|68|Muse Spark Open (high reasoning)|74.3|100|
+|69|Claude Sonnet 4.6 (high reasoning)|74.1|100|
+|70|GLM-5.4 (high reasoning)|73.1|100|
+|71|GLM-5.2 (high reasoning)|72.8|100|
+|72|Grok 4.7 (high reasoning)|72.8|100|
+|73|GPT-5.6 Terra (high reasoning)|72.4|100|
+|74|GLM-5.3 (high reasoning)|72.2|100|
+|75|GPT-5.2 Pro|71.8|100|
+|76|Qwen 3.7 Plus|70.9|100|
+|77|Claude Sonnet 5 (high reasoning)|69.9|100|
+|78|Claude Sonnet 4.6 Thinking 32K|69.4|100|
+|79|Qwen 3.6 Max Preview|69.4|100|
+|80|GLM-5|67.5|100|
+|81|GPT-5.2 (high reasoning)|66.2|100|
+|82|GPT-5.6 Luna (high reasoning)|66.1|100|
+|83|Gemma 4 31B Reasoning|65.9|100|
+|84|GPT-6 Luna (high reasoning)|65.8|100|
+|85|Claude Haiku 5.5 (high reasoning)|64.9|100|
+|86|Tencent Hy4 Preview|64.2|100|
+|87|Kimi K2.5 Thinking|63.7|100|
+|88|MiniMax-M3|63.4|100|
+|89|GPT-5.4 Mini (xhigh reasoning)|62.5|100|
+|90|Gemini 3 Flash Preview|61.8|100|
+|91|Gemini 3.5 Flash-Lite (high reasoning)|60.7|100|
+|92|DeepSeek V4 Pro Preview|59.9|100|
+|93|MiniMax M4 (high reasoning)|57.9|100|
+|94|Qwen 3.6 Plus|57.1|100|
+|95|GPT-5.2 (medium reasoning)|55.8|100|
+|96|Qwen3.8-27B|52.0|100|
+|97|Claude Opus 4.5 Thinking 16K|51.6|100|
+|98|Qwen3.5-397B-A17B|47.1|100|
+|99|GPT-5.2 (low reasoning)|46.4|100|
+|100|Grok 4.3|45.6|100|
+|101|Qwen3.5-122B-A10B|45.4|100|
+|102|Claude Sonnet 4.6 Thinking 16K|45.3|100|
+|103|Qwen3.5-27B|44.6|100|
+|104|Claude Sonnet 4.5 (no reasoning)|43.6|100|
+|105|Claude Sonnet 4.5 Thinking 16K|43.0|100|
+|106|Qwen4-35B-A3B (high)|43.0|100|
+|107|Claude Opus 4.5 (no reasoning)|42.0|100|
+|108|Tencent Hy3 (high)|40.6|100|
+|109|Claude Sonnet 4.6 (no reasoning)|40.4|100|
+|110|Claude Opus 4.7 (high reasoning)|39.3|100|
+|111|Claude 4.5 Haiku|37.5|100|
+|112|Claude Opus 4.6 (no reasoning)|37.2|100|
+|113|Step 5 (high reasoning)|37.0|100|
+|114|Qwen3.6-35B-A3B|35.5|100|
+|115|Qwen 3.7 Flash|35.4|100|
+|116|Step 3.7 Flash (high reasoning)|34.2|100|
+|117|Qwen3 Max (2026-01-23)|31.6|100|
+|118|Xiaomi MiMo V2.5 Pro|31.4|100|
+|119|DeepSeek V3.2|29.7|100|
+|120|MiniMax M3.1 Flash (high reasoning)|29.2|100|
+|121|MiniMax-M2.7|28.6|100|
+|122|ByteDance Seed2.0 Pro|28.0|100|
+|123|Mistral Large 4 (high)|27.2|100|
+|124|Step 3.5 Flash|22.8|100|
+|125|Xiaomi MiMo V2 Pro|22.0|100|
+|126|Baidu Ernie 5.1|20.0|100|
+|127|GPT-5.4 (no reasoning)|19.8|100|
+|128|GPT-5.5 (no reasoning)|19.1|100|
+|129|Tencent Hy3 Preview|18.9|100|
+|130|LongCat Flash Thinking|17.3|100|
+|131|Arcee Trinity Large Thinking|16.9|100|
+|132|MiniMax-M2.5|16.2|100|
+|133|GPT-5.2 (no reasoning)|15.8|100|
+|134|Gemma 4 31B IT|15.7|100|
+|135|Mistral Medium 3.5 (high)|14.6|100|
+|136|MiniMax-M2.1|12.8|100|
+|137|Nemotron 3 Super|12.4|100|
+|138|Claude Opus 4.7 (no reasoning)|11.9|100|
+|139|MiniMax-M2|11.9|100|
+|140|Qwen 3 Max Thinking|11.6|100|
+|141|Baidu Ernie 5.0|10.7|100|
+|142|Grok 4.20 0309 (Non-Reasoning)|9.4|100|
+|143|Mistral Large 3|8.9|100|
+|144|Gemini 3.1 Flash-Lite Preview|8.9|100|
+|145|Grok 4.1 Fast Non-Reasoning|8.8|100|
+|146|Tencent Hy3 (non-thinking)|8.2|100|
+|147|Llama 4 Maverick|8.1|100|
+|148|Grok 4.20 Non-Reasoning Exp Beta 0304|7.7|100|
+|149|Mistral Medium 3.1|7.1|100|
+|150|DeepSeek V3.2 (no reasoning)|6.8|100|
+|151|Ling 2.6 1T|5.5|100|
 
 ---
 # Humans vs. LLMs
@@ -707,6 +710,7 @@ These legacy or incomplete runs use the same scoring rule but are excluded from 
 
 ## Updates
 
+- December 14, 2026: DeepSeek V4.1 Flash 1214 (high) added.
 - December 11, 2026: GPT-6.3 Astra (high) added.
 - December 4, 2026: MiniMax M4 (high), GLM-5.4 (high), and Qwen4-35B-A3B (high) added.
 - December 1, 2026: Step 5 (high) and Amazon Ergo 1.0 (high) added.
