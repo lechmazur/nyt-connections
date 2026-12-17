@@ -19,10 +19,10 @@ per-puzzle values.
 
 ![940-puzzle leaderboard with Mistral 5 Flash (high) highlighted](images/nyt_connections_chart_highlighted.png)
 
-**Mistral 5 Flash (high)** scored **77.66%** and fully solved **609 of 940
-puzzles**. It beat Mistral Large 4 (high) by 50.22 percentage points and
-solved 490 more puzzles. On the newest 100, Flash scored 78.50% and
-solved 64 puzzles in full.
+**Mistral 5 Flash (high) solved 609 of 940 puzzles in full**, compared with
+119 for Mistral Large 4 (high). With partial credit, Flash scored **77.66%**,
+50.22 percentage points ahead of Large 4. On the newest 100 puzzles,
+Flash scored 78.50% and solved 64 in full.
 
 | Model | Score on 940 puzzles | Fully solved | Newest 100 score | Estimated cost per response at standard prices |
 |---|---:|---:|---:|---:|
@@ -30,10 +30,10 @@ solved 64 puzzles in full.
 | Mistral Large 4 (high) | 27.44% | 119 | 27.19% | 3.631¢ |
 | Mistral Medium 3.5 (high) | 12.89% | 21 | 14.56% | 9.804¢ |
 
-At standard list prices, Flash cost an estimated **70% less per answer**
-than Large 4. We ran Flash through Mistral's batch service and used the
-token counts Mistral reported, including reasoning tokens. The table and
-cost chart exclude the batch discount so the prices are comparable.
+Flash found more correct groups than Large 4 on **717 puzzles**. They
+tied on 195, and Large 4 found more on 28. At standard list prices, Flash
+cost an estimated **70% less per answer** despite using 5% more output
+tokens. A million output tokens cost $0.60 for Flash and $2.10 for Large 4.
 
 Scoreboard and model-comparison charts apply the current chart-suppression
 policy. The leaderboard tables retain every full-coverage result, including
@@ -202,6 +202,27 @@ The main board includes only models that completed all 940 puzzles.
 
 ---
 ## Model comparison scatter charts
+
+### Mistral 5 Flash compared with Seed2.1 Pro and DeepSeek Flash
+
+Mistral 5 Flash finished **0.17 percentage points** ahead of ByteDance
+Seed2.1 Pro. Mistral found more correct groups on 195 puzzles, Seed found
+more on 190, and they tied on 555. At standard prices, Seed's 940 answers cost
+an estimated 19.6 times as much as Mistral's.
+
+| Model | Score | Fully solved | Average output tokens per answer | Estimated cost for 940 answers |
+|---|---:|---:|---:|---:|
+| DeepSeek V4.1 Flash 1214 (high) | 92.28% | 807 | 5,521 | $3.14 |
+| Mistral 5 Flash (high) | 77.66% | 609 | 18,162 | $10.28 |
+| ByteDance Seed2.1 Pro | 77.49% | 605 | 48,408 | $201.51 |
+
+DeepSeek and Mistral had the same output price of $0.60 per million
+tokens. DeepSeek used about a third as many output tokens per answer
+and solved **198 more puzzles** in full.
+
+We ran Mistral through its batch service. The table and cost chart use
+standard list prices for all models and include recorded reasoning tokens.
+They exclude batch discounts and failed requests.
 
 ### Amazon Ergo 1.0, Step 5, and Step 5 Preview
 
