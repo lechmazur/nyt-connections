@@ -19,8 +19,8 @@ per-puzzle values.
 
 ![940-puzzle leaderboard with DeepSeek V4.1 Flash 1214 (high) highlighted](images/nyt_connections_chart_highlighted.png)
 
-The charts highlight **DeepSeek V4.1 Flash 1214 (high)**. Arrows on the cost and
-introduction-date charts connect the October and December Flash releases.
+The charts highlight **DeepSeek V4.1 Flash 1214 (high)**. The table below
+compares it with the October release, Flash 1017.
 
 | Model | Score on 940 puzzles | Fully solved | Newest 100 score | Estimated cost per response at standard prices |
 |---|---:|---:|---:|---:|
